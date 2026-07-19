@@ -37,11 +37,11 @@
 
 1. Описание структуры проекта:
 
-| Назначение | Репозиторий                                                        | Версия |
-| :--- |:-------------------------------------------------------------------| :--- |
-| **Главный установочный репозиторий** | [Playbook](https://github.com/1000karat/playbook)  | - |
+| Назначение | Репозиторий                                                | Версия |
+| :--- |:-----------------------------------------------------------| :--- |
+| **Главный установочный репозиторий** | [Playbook](https://github.com/1000karat/playbook)          | - |
 | **Vector Role** | [Vector](https://github.com/1000karat/vector-role)         | `v1.0.0` |
-| **LightHouse Role** | [LightHouse](https://github.com/1000karat/lighthouse-role| `v1.0.0` |
+| **LightHouse Role** | [LightHouse](https://github.com/1000karat/lighthouse-role) | `v1.0.0` |
 
 - плейбук, использующий роли через `requirements.yml`: ClickHouse, Vector и Lighthouse.
 - terraform проект для проверки работоспособности. Реализован bastion хост, т.к. Yandex Cloud блокирует создание множества хостов с внешним IP.
